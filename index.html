@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRANDSOP - Магазин перепродажи брендовой одежды</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">BRANDSOP</h1>
+                <p class="tagline">Магазин перепродажи брендовой одежды</p>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Добро пожаловать в BRANDSOP</h2>
+            <p>Ваш надежный источник качественной брендовой одежды по доступным ценам</p>
+        </section>
+
+        <section class="filters">
+            <h3>Фильтры</h3>
+            <div class="filter-group">
+                <label for="category">Категория:</label>
+                <select id="category" onchange="filterProducts()">
+                    <option value="all">Все</option>
+                    <option value="верхняя одежда">Верхняя одежда</option>
+                    <option value="джинсы">Джинсы</option>
+                    <option value="платья">Платья</option>
+                    <option value="обувь">Обувь</option>
+                    <option value="аксессуары">Аксессуары</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="brand">Бренд:</label>
+                <select id="brand" onchange="filterProducts()">
+                    <option value="all">Все</option>
+                    <option value="Gucci">Gucci</option>
+                    <option value="Prada">Prada</option>
+                    <option value="Louis Vuitton">Louis Vuitton</option>
+                    <option value="Chanel">Chanel</option>
+                    <option value="Dior">Dior</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="products">
+            <h3>Каталог товаров</h3>
+            <div id="product-list" class="product-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BRANDSOP. Магазин перепродажи брендовой одежды.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
